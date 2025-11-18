@@ -1,7 +1,4 @@
-echo "# asuncion-dennis" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/dhenzasuncion-rgb/asuncion-dennis.git
-git push -u origin main
+<h1>My First Cloud Deployment</h1>
+<h2>Hello, my name is Dennis Asuncion</h2>
+<img src="https://www.artstation.com/artwork/Gaw2W4" width="200"/>
+<p>This is my first deployed website!</p>
